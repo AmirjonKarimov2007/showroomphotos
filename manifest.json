@@ -2940,5 +2940,35 @@
     "article": "ZZ-1-2",
     "filename": "photos/5369006-patnos.webp",
     "source": "assets/keramika-turkiya/no-photo.png"
+  },
+  {
+    "smartupId": "949738",
+    "article": "DB-19-11",
+    "filename": "photos/949738-yogoch.webp",
+    "source": "assets/patnos-yogoch/edited/949738.png"
+  },
+  {
+    "smartupId": "1696386",
+    "article": "DB-130-22",
+    "filename": "photos/1696386-yogoch.webp",
+    "source": "assets/patnos-yogoch/edited/1696386.png"
+  },
+  {
+    "smartupId": "3058134",
+    "article": "DB-130-87",
+    "filename": "photos/3058134-yogoch.webp",
+    "source": "assets/patnos-yogoch/edited/3058134.png"
+  },
+  {
+    "smartupId": "2363228",
+    "article": "DB-130-105",
+    "filename": "photos/2363228-yogoch.webp",
+    "source": "assets/patnos-yogoch/edited/2363228.png"
+  },
+  {
+    "smartupId": "3284803",
+    "article": "DB-130-119",
+    "filename": "photos/3284803-yogoch.webp",
+    "source": "assets/patnos-yogoch/edited/3284803.png"
   }
 ]
