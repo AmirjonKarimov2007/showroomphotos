@@ -2826,5 +2826,119 @@
     "article": "XP-37-213",
     "filename": "photos/5520729.webp",
     "source": "assets/melamin-xp37/individual/xp-37-213.webp"
+  },
+  {
+    "smartupId": "4321488",
+    "article": "DB-2-248",
+    "filename": "photos/4321488-patnos.webp",
+    "source": "assets/patnos-metall/edited/4321488.png"
+  },
+  {
+    "smartupId": "4611767",
+    "article": "DB-2-293",
+    "filename": "photos/4611767-patnos.webp",
+    "source": "assets/patnos-metall/edited/4611767.png"
+  },
+  {
+    "smartupId": "4611768",
+    "article": "DB-2-294",
+    "filename": "photos/4611768-patnos.webp",
+    "source": "assets/patnos-metall/edited/4611768.png"
+  },
+  {
+    "smartupId": "2363200",
+    "article": "DB-3-71",
+    "filename": "photos/2363200-patnos.webp",
+    "source": "assets/patnos-metall/source/2363200.jpg"
+  },
+  {
+    "smartupId": "2363201",
+    "article": "DB-3-72",
+    "filename": "photos/2363201-patnos.webp",
+    "source": "assets/patnos-metall/source/2363201.jpg"
+  },
+  {
+    "smartupId": "804865",
+    "article": "DB-6-22",
+    "filename": "photos/804865-patnos.webp",
+    "source": "assets/patnos-metall/edited/804865.png"
+  },
+  {
+    "smartupId": "804866",
+    "article": "DB-6-23",
+    "filename": "photos/804866-patnos.webp",
+    "source": "assets/patnos-metall/edited/804866.png"
+  },
+  {
+    "smartupId": "804867",
+    "article": "DB-6-24",
+    "filename": "photos/804867-patnos.webp",
+    "source": "assets/patnos-metall/edited/804867.png"
+  },
+  {
+    "smartupId": "1010507",
+    "article": "DB-6-100",
+    "filename": "photos/1010507-patnos.webp",
+    "source": "assets/patnos-metall/edited/1010507.png"
+  },
+  {
+    "smartupId": "3168990",
+    "article": "DB-6-100",
+    "filename": "photos/3168990-patnos.webp",
+    "source": "assets/patnos-metall/edited/1010507.png"
+  },
+  {
+    "smartupId": "140579",
+    "article": "GB-1-24",
+    "filename": "photos/140579-patnos.webp",
+    "source": "assets/patnos-metall/edited/140579.png"
+  },
+  {
+    "smartupId": "140580",
+    "article": "GB-1-25",
+    "filename": "photos/140580-patnos.webp",
+    "source": "assets/patnos-metall/edited/140580.png"
+  },
+  {
+    "smartupId": "141444",
+    "article": "GB-44-24",
+    "filename": "photos/141444-patnos.webp",
+    "source": "assets/patnos-metall/edited/141444.png"
+  },
+  {
+    "smartupId": "139732",
+    "article": "SV-43-24",
+    "filename": "photos/139732-patnos.webp",
+    "source": "assets/patnos-metall/edited/139732.png"
+  },
+  {
+    "smartupId": "4128597",
+    "article": "XP-30-103",
+    "filename": "photos/4128597-patnos.webp",
+    "source": "assets/patnos-metall/edited/4128597.png"
+  },
+  {
+    "smartupId": "5121985",
+    "article": "XP-47-14",
+    "filename": "photos/5121985-patnos.webp",
+    "source": "assets/patnos-metall/edited/5121985.png"
+  },
+  {
+    "smartupId": "5121988",
+    "article": "XP-47-29",
+    "filename": "photos/5121988-patnos.webp",
+    "source": "assets/patnos-metall/edited/5121988.png"
+  },
+  {
+    "smartupId": "5369005",
+    "article": "ZZ-1-1",
+    "filename": "photos/5369005-patnos.webp",
+    "source": "assets/keramika-turkiya/no-photo.png"
+  },
+  {
+    "smartupId": "5369006",
+    "article": "ZZ-1-2",
+    "filename": "photos/5369006-patnos.webp",
+    "source": "assets/keramika-turkiya/no-photo.png"
   }
 ]
